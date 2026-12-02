@@ -1,0 +1,10 @@
+{
+  "bankroll": 1000,
+  "flat_stake": 10,
+  "max_stake_pct": 1.0,
+  "min_edge": 0.04,
+  "markets": ["corners", "cards"],
+  "leagues": ["Championship", "League One", "Eredivisie", "Liga Portugal 2", "Saudi Pro League"],
+  "dispersion": {"corners": 12.0, "cards": 6.0},
+  "shrink_games": 8
+}

@@ -1,0 +1,5 @@
+match_id,date,league,home,away,market,home_for,home_against,away_for,away_against,league_avg,games_home,games_away
+m1,2026-12-26,Championship,Home FC,Away United,corners,6.1,4.2,4.8,5.9,10.4,10,10
+m2,2026-12-26,Championship,Home FC,Away United,cards,2.3,2.1,2.4,2.2,4.3,10,10
+m3,2026-12-26,Eredivisie,North City,South Town,corners,5.0,4.9,4.1,5.4,9.9,6,8
+m4,2026-12-26,Eredivisie,North City,South Town,cards,1.6,1.8,1.9,2.0,3.6,6,8

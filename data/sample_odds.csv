@@ -1,0 +1,7 @@
+match_id,market,side,line,odds
+m1,corners,over,9.5,2.05
+m1,corners,under,9.5,1.80
+m2,cards,over,4.5,1.95
+m2,cards,under,4.5,1.85
+m3,corners,over,9.5,1.90
+m4,cards,under,3.5,1.72
